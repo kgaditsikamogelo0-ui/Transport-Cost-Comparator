@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Transport Results" android:textSize="24sp" android:textStyle="bold"/>
+
+        <TextView android:id="@+id/resultMode" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/resultTransportType" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/resultDailyCost" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/resultMonthlyCost" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/resultMonthlyDistance" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/resultCategory" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/resultRecommendation" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:padding="10dp"/>
+
+        <Button android:id="@+id/calculateAgainButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Calculate Again"/>
+
+        <Button android:id="@+id/resultsExitButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Exit"/>
+    </LinearLayout>
+</ScrollView>

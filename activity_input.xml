@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Transport Cost Input" android:textSize="24sp" android:textStyle="bold"/>
+
+        <EditText android:id="@+id/modeInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Mode of Transport"/>
+
+        <Spinner android:id="@+id/transportType" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/distanceInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Distance per Day (km)" android:inputType="numberDecimal"/>
+
+        <EditText android:id="@+id/costInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Cost per Kilometre (R/km)" android:inputType="numberDecimal"/>
+
+        <Button android:id="@+id/dateButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Select Travel Date"/>
+
+        <TextView android:id="@+id/dateText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="No date selected" android:padding="8dp"/>
+
+        <Button android:id="@+id/calculateButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Calculate &amp; Save"/>
+
+        <Button android:id="@+id/clearButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Clear"/>
+    </LinearLayout>
+</ScrollView>
